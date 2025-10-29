@@ -1,0 +1,62 @@
+oct 29, 2025 3:08:39 P. M. com.mycompany.elevator_manager.models.Elevator run
+INFORMACIÓN: Elevador 3 iniciado en piso 1
+oct 29, 2025 3:08:44 P. M. com.mycompany.elevator_manager.models.Elevator stopElevator
+INFORMACIÓN: Elevador 3 detenido
+oct 29, 2025 3:08:56 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 3 - RESET iniciado
+oct 29, 2025 3:08:56 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 3 - RESET completado
+oct 29, 2025 3:09:00 P. M. com.mycompany.elevator_manager.models.Elevator pressInternalButton
+INFORMACIÓN: Elevador 3 - Botón interno presionado: piso 9
+oct 29, 2025 3:09:01 P. M. com.mycompany.elevator_manager.models.Elevator pressInternalButton
+INFORMACIÓN: Elevador 3 - Botón interno presionado: piso 6
+oct 29, 2025 3:09:07 P. M. com.mycompany.elevator_manager.models.Elevator pressInternalButton
+INFORMACIÓN: Elevador 3 - Botón interno presionado: piso 2
+oct 29, 2025 3:09:07 P. M. com.mycompany.elevator_manager.models.Elevator pressInternalButton
+INFORMACIÓN: Elevador 3 - Botón interno presionado: piso 5
+oct 29, 2025 3:09:23 P. M. com.mycompany.elevator_manager.models.Elevator addCommand
+INFORMACIÓN: Elevador 3 recibió comando: ir a piso 1
+oct 29, 2025 3:10:53 P. M. com.mycompany.elevator_manager.models.Elevator run
+INFORMACIÓN: Elevador 3 iniciado en piso 1
+oct 29, 2025 3:13:55 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 3 - RESET iniciado
+oct 29, 2025 3:13:55 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 3 - RESET completado
+oct 29, 2025 3:17:02 P. M. com.mycompany.elevator_manager.models.Elevator run
+INFORMACIÓN: Elevador 3 iniciado en piso 1
+oct 29, 2025 3:17:24 P. M. com.mycompany.elevator_manager.models.Elevator stopElevator
+INFORMACIÓN: Elevador 3 detenido
+oct 29, 2025 3:17:28 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 3 - RESET iniciado
+oct 29, 2025 3:17:28 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 3 - RESET completado
+oct 29, 2025 3:20:23 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 3 - RESET iniciado
+oct 29, 2025 3:20:23 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 3 - RESET completado
+oct 29, 2025 3:21:24 P. M. com.mycompany.elevator_manager.models.Elevator run
+INFORMACIÓN: Elevador 3 iniciado en piso 1
+oct 29, 2025 3:25:59 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 3 - RESET iniciado
+oct 29, 2025 3:25:59 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 3 - RESET completado
+oct 29, 2025 3:26:52 P. M. com.mycompany.elevator_manager.models.Elevator run
+INFORMACIÓN: Elevador 3 iniciado en piso 1
+oct 29, 2025 3:26:52 P. M. com.mycompany.elevator_manager.models.Elevator processCommands
+INFORMACIÓN: Elevador 3 - Sin comandos, modo IDLE
+oct 29, 2025 3:29:29 P. M. com.mycompany.elevator_manager.models.Elevator stopElevator
+INFORMACIÓN: Elevador 3 detenido
+oct 29, 2025 3:32:18 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 3 - RESET iniciado
+oct 29, 2025 3:32:18 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 3 - RESET completado
+oct 29, 2025 3:32:30 P. M. com.mycompany.elevator_manager.models.Elevator run
+INFORMACIÓN: Elevador 3 iniciado en piso 1
+oct 29, 2025 3:32:30 P. M. com.mycompany.elevator_manager.models.Elevator processCommands
+INFORMACIÓN: Elevador 3 - Sin comandos, modo IDLE
+oct 29, 2025 3:33:29 P. M. com.mycompany.elevator_manager.models.Elevator stopElevator
+INFORMACIÓN: Elevador 3 detenido
+oct 29, 2025 3:36:29 P. M. com.mycompany.elevator_manager.models.Elevator run
+INFORMACIÓN: Elevador 3 iniciado en piso 1
+oct 29, 2025 3:36:29 P. M. com.mycompany.elevator_manager.models.Elevator processCommands
+INFORMACIÓN: Elevador 3 - Sin comandos, modo IDLE

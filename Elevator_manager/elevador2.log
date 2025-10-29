@@ -1,0 +1,84 @@
+oct 29, 2025 3:08:39 P. M. com.mycompany.elevator_manager.models.Elevator run
+INFORMACIÓN: Elevador 2 iniciado en piso 1
+oct 29, 2025 3:08:44 P. M. com.mycompany.elevator_manager.models.Elevator stopElevator
+INFORMACIÓN: Elevador 2 detenido
+oct 29, 2025 3:08:56 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 2 - RESET iniciado
+oct 29, 2025 3:08:56 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 2 - RESET completado
+oct 29, 2025 3:09:09 P. M. com.mycompany.elevator_manager.models.Elevator addCommand
+INFORMACIÓN: Elevador 2 recibió comando: ir a piso 1
+oct 29, 2025 3:09:21 P. M. com.mycompany.elevator_manager.models.Elevator pressInternalButton
+INFORMACIÓN: Elevador 2 - Botón interno presionado: piso 10
+oct 29, 2025 3:10:53 P. M. com.mycompany.elevator_manager.models.Elevator run
+INFORMACIÓN: Elevador 2 iniciado en piso 1
+oct 29, 2025 3:13:55 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 2 - RESET iniciado
+oct 29, 2025 3:13:55 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 2 - RESET completado
+oct 29, 2025 3:17:02 P. M. com.mycompany.elevator_manager.models.Elevator run
+INFORMACIÓN: Elevador 2 iniciado en piso 1
+oct 29, 2025 3:17:24 P. M. com.mycompany.elevator_manager.models.Elevator stopElevator
+INFORMACIÓN: Elevador 2 detenido
+oct 29, 2025 3:17:28 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 2 - RESET iniciado
+oct 29, 2025 3:17:28 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 2 - RESET completado
+oct 29, 2025 3:20:23 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 2 - RESET iniciado
+oct 29, 2025 3:20:23 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 2 - RESET completado
+oct 29, 2025 3:21:24 P. M. com.mycompany.elevator_manager.models.Elevator run
+INFORMACIÓN: Elevador 2 iniciado en piso 1
+oct 29, 2025 3:25:59 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 2 - RESET iniciado
+oct 29, 2025 3:25:59 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 2 - RESET completado
+oct 29, 2025 3:26:52 P. M. com.mycompany.elevator_manager.models.Elevator run
+INFORMACIÓN: Elevador 2 iniciado en piso 1
+oct 29, 2025 3:26:52 P. M. com.mycompany.elevator_manager.models.Elevator processCommands
+INFORMACIÓN: Elevador 2 - Sin comandos, modo IDLE
+oct 29, 2025 3:27:51 P. M. com.mycompany.elevator_manager.models.Elevator addCommand
+INFORMACIÓN: Elevador 2 recibió comando: ir a piso 2
+oct 29, 2025 3:27:51 P. M. com.mycompany.elevator_manager.models.Elevator moveToFloor
+INFORMACIÓN: Elevador 2 - Cambio de dirección a ARRIBA
+oct 29, 2025 3:27:51 P. M. com.mycompany.elevator_manager.models.Elevator moveToFloor
+INFORMACIÓN: Elevador 2 subiendo a piso 2
+oct 29, 2025 3:27:52 P. M. com.mycompany.elevator_manager.models.Elevator arriveAtFloor
+INFORMACIÓN: Elevador 2 llegó a piso 2
+oct 29, 2025 3:27:52 P. M. com.mycompany.elevator_manager.models.Elevator arriveAtFloor
+INFORMACIÓN: Elevador 2 parando en piso 2 para recoger/dejar personas
+oct 29, 2025 3:27:54 P. M. com.mycompany.elevator_manager.models.Elevator processCommands
+INFORMACIÓN: Elevador 2 - Sin comandos, modo IDLE
+oct 29, 2025 3:28:00 P. M. com.mycompany.elevator_manager.models.Elevator pressInternalButton
+INFORMACIÓN: Elevador 2 - Botón interno presionado: piso 5
+oct 29, 2025 3:28:00 P. M. com.mycompany.elevator_manager.models.Elevator moveToFloor
+INFORMACIÓN: Elevador 2 - Cambio de dirección a ARRIBA
+oct 29, 2025 3:28:00 P. M. com.mycompany.elevator_manager.models.Elevator moveToFloor
+INFORMACIÓN: Elevador 2 subiendo a piso 3
+oct 29, 2025 3:28:01 P. M. com.mycompany.elevator_manager.models.Elevator moveToFloor
+INFORMACIÓN: Elevador 2 subiendo a piso 4
+oct 29, 2025 3:28:02 P. M. com.mycompany.elevator_manager.models.Elevator moveToFloor
+INFORMACIÓN: Elevador 2 subiendo a piso 5
+oct 29, 2025 3:28:03 P. M. com.mycompany.elevator_manager.models.Elevator arriveAtFloor
+INFORMACIÓN: Elevador 2 llegó a piso 5
+oct 29, 2025 3:28:03 P. M. com.mycompany.elevator_manager.models.Elevator arriveAtFloor
+INFORMACIÓN: Elevador 2 parando en piso 5 para recoger/dejar personas
+oct 29, 2025 3:28:05 P. M. com.mycompany.elevator_manager.models.Elevator processCommands
+INFORMACIÓN: Elevador 2 - Sin comandos, modo IDLE
+oct 29, 2025 3:29:29 P. M. com.mycompany.elevator_manager.models.Elevator stopElevator
+INFORMACIÓN: Elevador 2 detenido
+oct 29, 2025 3:32:18 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 2 - RESET iniciado
+oct 29, 2025 3:32:18 P. M. com.mycompany.elevator_manager.models.Elevator resetElevator
+INFORMACIÓN: Elevador 2 - RESET completado
+oct 29, 2025 3:32:30 P. M. com.mycompany.elevator_manager.models.Elevator run
+INFORMACIÓN: Elevador 2 iniciado en piso 1
+oct 29, 2025 3:32:30 P. M. com.mycompany.elevator_manager.models.Elevator processCommands
+INFORMACIÓN: Elevador 2 - Sin comandos, modo IDLE
+oct 29, 2025 3:33:29 P. M. com.mycompany.elevator_manager.models.Elevator stopElevator
+INFORMACIÓN: Elevador 2 detenido
+oct 29, 2025 3:36:29 P. M. com.mycompany.elevator_manager.models.Elevator run
+INFORMACIÓN: Elevador 2 iniciado en piso 1
+oct 29, 2025 3:36:29 P. M. com.mycompany.elevator_manager.models.Elevator processCommands
+INFORMACIÓN: Elevador 2 - Sin comandos, modo IDLE
