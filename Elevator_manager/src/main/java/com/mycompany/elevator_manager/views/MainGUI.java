@@ -6,6 +6,8 @@ import javax.swing.*;
 import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
+import javax.swing.JScrollBar;
+// ... tus otras importaciones
 
 /**
  * Interfaz Gráfica Principal del Sistema Elevator Manager
@@ -313,16 +315,25 @@ public class MainGUI extends JFrame {
                 if (i < components.length) {
                     JPanel panel = (JPanel) components[i];
                     
-                    // Obtener el área de información
+                    // Obtener el área de información y el scroll
                     JScrollPane scroll = (JScrollPane) panel.getComponent(1);
                     JTextArea area = (JTextArea) scroll.getViewport().getView();
                     
+                    // --- INICIO DE LA MODIFICACIÓN 1 ---
+                    // 1. Guardar la posición actual del scroll
+                    int scrollValue = scroll.getVerticalScrollBar().getValue();
+                    // --- FIN DE LA MODIFICACIÓN 1 ---
+
                     // Actualizar información del elevador
                     StringBuilder info = new StringBuilder();
                     info.append("=======================\n");
                     info.append("Piso Actual: ").append(elevator.getCurrentFloor()).append("\n");
                     info.append("Dirección: ").append(getDirectionSymbol(elevator.getDirection())).append("\n");
                     info.append("Comandos Pendientes: ").append(elevator.getCommandQueueSize()).append("\n\n");
+                    
+                    // Generar y añadir el arte ASCII del edificio
+                    info.append(createElevatorShaftArt(elevator.getCurrentFloor(), totalFloors));
+                    info.append("\n=======================\n");
                     
                     info.append("Botones Encendidos:\n");
                     boolean[] buttons = elevator.getInternalButtons();
@@ -338,10 +349,44 @@ public class MainGUI extends JFrame {
                     }
                     
                     area.setText(info.toString());
+                    
+                    // --- INICIO DE LA MODIFICACIÓN 2 ---
+                    // 2. Restaurar la posición del scroll
+                    // Se usa invokeLater para asegurar que se ejecute después de que Swing procese el setText()
+                    SwingUtilities.invokeLater(() -> {
+                        scroll.getVerticalScrollBar().setValue(scrollValue);
+                    });
+                    // --- FIN DE LA MODIFICACIÓN 2 ---
                 }
                 i++;
             }
         }
+    }
+    
+    /**
+     * Genera una representación ASCII del elevador en el edificio.
+     * @param currentFloor El piso actual del elevador
+     * @param totalFloors El total de pisos del edificio
+     * @return String con el dibujo ASCII
+     */
+    private String createElevatorShaftArt(int currentFloor, int totalFloors) {
+        StringBuilder art = new StringBuilder();
+        art.append("   ||||||||||\n"); // Techo
+        
+        for (int i = totalFloors; i >= 1; i--) {
+            art.append("   || ");
+            if (i == currentFloor) {
+                art.append(" [] "); // Representación del elevador
+            } else {
+                // Formato para alinear números de 1 y 2 dígitos (ej. " 9  " o " 10 ")
+                art.append(String.format(" %-2d ", i)); 
+            }
+            art.append(" ||\n");
+            art.append("   ||______|| \n"); // Piso
+        }
+        
+        art.append("  /__________\\ \n"); // Base
+        return art.toString();
     }
     
     /**
@@ -413,3 +458,4 @@ public class MainGUI extends JFrame {
         SwingUtilities.invokeLater(() -> new MainGUI());
     }
 }
+

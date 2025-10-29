@@ -60,3 +60,39 @@ oct 29, 2025 3:36:29 P. M. com.mycompany.elevator_manager.models.Elevator run
 INFORMACIÓN: Elevador 3 iniciado en piso 1
 oct 29, 2025 3:36:29 P. M. com.mycompany.elevator_manager.models.Elevator processCommands
 INFORMACIÓN: Elevador 3 - Sin comandos, modo IDLE
+[2025-10-29 16:00:53] === Elevador 3 iniciado en piso 1 === 
+[2025-10-29 16:00:53] Elevador 3 [IDLE] En espera de comandos 
+[2025-10-29 16:02:12] Elevador 3 [COMANDO] Recibido: ir a piso 2 
+[2025-10-29 16:02:12] Elevador 3 >> Cambio de direccion: SUBIENDO 
+[2025-10-29 16:02:12] Elevador 3 -> Subiendo a piso 2 
+[2025-10-29 16:02:13] Elevador 3 *** LLEGO A PISO 2 *** 
+[2025-10-29 16:02:13] Elevador 3 [PARADA] Recogiendo/dejando pasajeros en piso 2 
+[2025-10-29 16:02:15] Elevador 3 [PARTIDA] Continuando desde piso 2 
+[2025-10-29 16:02:16] Elevador 3 [IDLE] En espera de comandos 
+[2025-10-29 16:02:16] Elevador 3 [BOTON] Presionado boton interno: piso 1 
+[2025-10-29 16:02:16] Elevador 3 >> Cambio de direccion: BAJANDO 
+[2025-10-29 16:02:16] Elevador 3 -> Bajando a piso 1 
+[2025-10-29 16:02:17] Elevador 3 *** LLEGO A PISO 1 *** 
+[2025-10-29 16:02:17] Elevador 3 [PARADA] Recogiendo/dejando pasajeros en piso 1 
+[2025-10-29 16:02:19] Elevador 3 [PARTIDA] Continuando desde piso 1 
+[2025-10-29 16:02:20] Elevador 3 [IDLE] En espera de comandos 
+[2025-10-29 16:02:34] Elevador 3 ============ RESET INICIADO ============ 
+[2025-10-29 16:02:34] Elevador 3 [RESET] Ya esta en piso 1 
+[2025-10-29 16:02:34] Elevador 3 ============ RESET COMPLETO ============ 
+[2025-10-29 16:02:34] Elevador 3 [IDLE] En espera de comandos 
+[2025-10-29 16:05:02] === Elevador 3 iniciado en piso 1 === 
+[2025-10-29 16:05:02] Elevador 3 [IDLE] En espera de comandos 
+[2025-10-29 16:05:26] Elevador 3 === DETENIDO === 
+[2025-10-29 16:05:29] Elevador 3 ============ RESET INICIADO ============ 
+[2025-10-29 16:05:29] Elevador 3 [RESET] Ya esta en piso 1 
+[2025-10-29 16:05:29] Elevador 3 ============ RESET COMPLETO ============ 
+[2025-10-29 16:08:13] === Elevador 3 iniciado en piso 1 === 
+[2025-10-29 16:08:13] Elevador 3 [IDLE] En espera de comandos 
+[2025-10-29 16:09:08] Elevador 3 ============ RESET INICIADO ============ 
+[2025-10-29 16:09:08] Elevador 3 [RESET] Ya esta en piso 1 
+[2025-10-29 16:09:08] Elevador 3 ============ RESET COMPLETO ============ 
+[2025-10-29 16:09:08] Elevador 3 [IDLE] En espera de comandos 
+[2025-10-29 16:09:35] Elevador 3 ============ RESET INICIADO ============ 
+[2025-10-29 16:09:35] Elevador 3 [RESET] Ya esta en piso 1 
+[2025-10-29 16:09:35] Elevador 3 ============ RESET COMPLETO ============ 
+[2025-10-29 16:09:35] Elevador 3 [IDLE] En espera de comandos 

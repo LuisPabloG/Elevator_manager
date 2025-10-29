@@ -276,3 +276,111 @@ oct 29, 2025 3:36:54 P. M. com.mycompany.elevator_manager.models.Elevator arriv
 INFORMACIÓN: Elevador 1 parando en piso 2 para recoger/dejar personas
 oct 29, 2025 3:36:57 P. M. com.mycompany.elevator_manager.models.Elevator processCommands
 INFORMACIÓN: Elevador 1 - Sin comandos, modo IDLE
+[2025-10-29 16:00:53] === Elevador 1 iniciado en piso 1 === 
+[2025-10-29 16:00:53] Elevador 1 [IDLE] En espera de comandos 
+[2025-10-29 16:00:59] Elevador 1 [COMANDO] Recibido: ir a piso 5 
+[2025-10-29 16:00:59] Elevador 1 >> Cambio de direccion: SUBIENDO 
+[2025-10-29 16:00:59] Elevador 1 -> Subiendo a piso 2 
+[2025-10-29 16:01:00] Elevador 1 -> Subiendo a piso 3 
+[2025-10-29 16:01:01] Elevador 1 -> Subiendo a piso 4 
+[2025-10-29 16:01:02] Elevador 1 -> Subiendo a piso 5 
+[2025-10-29 16:01:03] Elevador 1 *** LLEGO A PISO 5 *** 
+[2025-10-29 16:01:03] Elevador 1 [PARADA] Recogiendo/dejando pasajeros en piso 5 
+[2025-10-29 16:01:05] Elevador 1 [PARTIDA] Continuando desde piso 5 
+[2025-10-29 16:01:05] Elevador 1 [IDLE] En espera de comandos 
+[2025-10-29 16:01:08] Elevador 1 [BOTON] Presionado boton interno: piso 3 
+[2025-10-29 16:01:08] Elevador 1 >> Cambio de direccion: BAJANDO 
+[2025-10-29 16:01:08] Elevador 1 -> Bajando a piso 4 
+[2025-10-29 16:01:09] Elevador 1 -> Bajando a piso 3 
+[2025-10-29 16:01:10] Elevador 1 *** LLEGO A PISO 3 *** 
+[2025-10-29 16:01:10] Elevador 1 [PARADA] Recogiendo/dejando pasajeros en piso 3 
+[2025-10-29 16:01:12] Elevador 1 [PARTIDA] Continuando desde piso 3 
+[2025-10-29 16:01:12] Elevador 1 [IDLE] En espera de comandos 
+[2025-10-29 16:01:34] Elevador 1 [BOTON] Presionado boton interno: piso 5 
+[2025-10-29 16:01:34] Elevador 1 >> Cambio de direccion: SUBIENDO 
+[2025-10-29 16:01:34] Elevador 1 -> Subiendo a piso 4 
+[2025-10-29 16:01:35] Elevador 1 -> Subiendo a piso 5 
+[2025-10-29 16:01:36] Elevador 1 *** LLEGO A PISO 5 *** 
+[2025-10-29 16:01:36] Elevador 1 [PARADA] Recogiendo/dejando pasajeros en piso 5 
+[2025-10-29 16:01:38] Elevador 1 [PARTIDA] Continuando desde piso 5 
+[2025-10-29 16:01:38] Elevador 1 [IDLE] En espera de comandos 
+[2025-10-29 16:02:34] Elevador 1 ============ RESET INICIADO ============ 
+[2025-10-29 16:02:34] Elevador 1 [RESET] Regresando a piso 1 desde piso 5 
+[2025-10-29 16:02:34] Elevador 1 ============ RESET COMPLETO ============ 
+[2025-10-29 16:02:34] Elevador 1 -> Bajando a piso 4 
+[2025-10-29 16:02:35] Elevador 1 -> Bajando a piso 3 
+[2025-10-29 16:02:36] Elevador 1 -> Bajando a piso 2 
+[2025-10-29 16:02:37] Elevador 1 -> Bajando a piso 1 
+[2025-10-29 16:02:38] Elevador 1 *** LLEGO A PISO 1 *** 
+[2025-10-29 16:02:38] Elevador 1 [PARADA] Recogiendo/dejando pasajeros en piso 1 
+[2025-10-29 16:02:38] Elevador 1 [RESET] Posicionado en piso 1, direccion UP 
+[2025-10-29 16:02:40] Elevador 1 [PARTIDA] Continuando desde piso 1 
+[2025-10-29 16:02:40] Elevador 1 [IDLE] En espera de comandos 
+[2025-10-29 16:04:59] Elevador 1 [COMANDO] Recibido: ir a piso 3 
+[2025-10-29 16:05:02] === Elevador 1 iniciado en piso 1 === 
+[2025-10-29 16:05:02] Elevador 1 -> Subiendo a piso 2 
+[2025-10-29 16:05:03] Elevador 1 -> Subiendo a piso 3 
+[2025-10-29 16:05:04] Elevador 1 *** LLEGO A PISO 3 *** 
+[2025-10-29 16:05:04] Elevador 1 [PARADA] Recogiendo/dejando pasajeros en piso 3 
+[2025-10-29 16:05:06] Elevador 1 [PARTIDA] Continuando desde piso 3 
+[2025-10-29 16:05:06] Elevador 1 [IDLE] En espera de comandos 
+[2025-10-29 16:05:26] Elevador 1 === DETENIDO === 
+[2025-10-29 16:05:29] Elevador 1 ============ RESET INICIADO ============ 
+[2025-10-29 16:05:29] Elevador 1 [RESET] Regresando a piso 1 desde piso 3 
+[2025-10-29 16:05:29] Elevador 1 ============ RESET COMPLETO ============ 
+[2025-10-29 16:08:13] === Elevador 1 iniciado en piso 1 === 
+[2025-10-29 16:08:13] Elevador 1 [IDLE] En espera de comandos 
+[2025-10-29 16:08:18] Elevador 1 [COMANDO] Recibido: ir a piso 6 
+[2025-10-29 16:08:18] Elevador 1 >> Cambio de direccion: SUBIENDO 
+[2025-10-29 16:08:18] Elevador 1 -> Subiendo a piso 2 
+[2025-10-29 16:08:19] Elevador 1 -> Subiendo a piso 3 
+[2025-10-29 16:08:20] Elevador 1 -> Subiendo a piso 4 
+[2025-10-29 16:08:21] Elevador 1 -> Subiendo a piso 5 
+[2025-10-29 16:08:22] Elevador 1 -> Subiendo a piso 6 
+[2025-10-29 16:08:23] Elevador 1 *** LLEGO A PISO 6 *** 
+[2025-10-29 16:08:23] Elevador 1 [PARADA] Recogiendo/dejando pasajeros en piso 6 
+[2025-10-29 16:08:25] Elevador 1 [PARTIDA] Continuando desde piso 6 
+[2025-10-29 16:08:25] Elevador 1 [IDLE] En espera de comandos 
+[2025-10-29 16:08:32] Elevador 1 [BOTON] Presionado boton interno: piso 9 
+[2025-10-29 16:08:32] Elevador 1 >> Cambio de direccion: SUBIENDO 
+[2025-10-29 16:08:32] Elevador 1 -> Subiendo a piso 7 
+[2025-10-29 16:08:33] Elevador 1 -> Subiendo a piso 8 
+[2025-10-29 16:08:34] Elevador 1 -> Subiendo a piso 9 
+[2025-10-29 16:08:35] Elevador 1 *** LLEGO A PISO 9 *** 
+[2025-10-29 16:08:35] Elevador 1 [PARADA] Recogiendo/dejando pasajeros en piso 9 
+[2025-10-29 16:08:37] Elevador 1 [PARTIDA] Continuando desde piso 9 
+[2025-10-29 16:08:37] Elevador 1 [IDLE] En espera de comandos 
+[2025-10-29 16:09:08] Elevador 1 ============ RESET INICIADO ============ 
+[2025-10-29 16:09:08] Elevador 1 [RESET] Regresando a piso 1 desde piso 9 
+[2025-10-29 16:09:08] Elevador 1 ============ RESET COMPLETO ============ 
+[2025-10-29 16:09:08] Elevador 1 -> Bajando a piso 8 
+[2025-10-29 16:09:09] Elevador 1 -> Bajando a piso 7 
+[2025-10-29 16:09:10] Elevador 1 -> Bajando a piso 6 
+[2025-10-29 16:09:11] Elevador 1 -> Bajando a piso 5 
+[2025-10-29 16:09:12] Elevador 1 -> Bajando a piso 4 
+[2025-10-29 16:09:13] Elevador 1 -> Bajando a piso 3 
+[2025-10-29 16:09:14] Elevador 1 -> Bajando a piso 2 
+[2025-10-29 16:09:15] Elevador 1 -> Bajando a piso 1 
+[2025-10-29 16:09:16] Elevador 1 *** LLEGO A PISO 1 *** 
+[2025-10-29 16:09:16] Elevador 1 [PARADA] Recogiendo/dejando pasajeros en piso 1 
+[2025-10-29 16:09:16] Elevador 1 [RESET] Posicionado en piso 1, direccion UP 
+[2025-10-29 16:09:18] Elevador 1 [PARTIDA] Continuando desde piso 1 
+[2025-10-29 16:09:18] Elevador 1 [IDLE] En espera de comandos 
+[2025-10-29 16:09:21] Elevador 1 [COMANDO] Recibido: ir a piso 3 
+[2025-10-29 16:09:21] Elevador 1 >> Cambio de direccion: SUBIENDO 
+[2025-10-29 16:09:21] Elevador 1 -> Subiendo a piso 2 
+[2025-10-29 16:09:22] Elevador 1 -> Subiendo a piso 3 
+[2025-10-29 16:09:23] Elevador 1 *** LLEGO A PISO 3 *** 
+[2025-10-29 16:09:23] Elevador 1 [PARADA] Recogiendo/dejando pasajeros en piso 3 
+[2025-10-29 16:09:25] Elevador 1 [PARTIDA] Continuando desde piso 3 
+[2025-10-29 16:09:25] Elevador 1 [IDLE] En espera de comandos 
+[2025-10-29 16:09:35] Elevador 1 ============ RESET INICIADO ============ 
+[2025-10-29 16:09:35] Elevador 1 [RESET] Regresando a piso 1 desde piso 3 
+[2025-10-29 16:09:35] Elevador 1 ============ RESET COMPLETO ============ 
+[2025-10-29 16:09:35] Elevador 1 -> Bajando a piso 2 
+[2025-10-29 16:09:36] Elevador 1 -> Bajando a piso 1 
+[2025-10-29 16:09:37] Elevador 1 *** LLEGO A PISO 1 *** 
+[2025-10-29 16:09:37] Elevador 1 [PARADA] Recogiendo/dejando pasajeros en piso 1 
+[2025-10-29 16:09:37] Elevador 1 [RESET] Posicionado en piso 1, direccion UP 
+[2025-10-29 16:09:39] Elevador 1 [PARTIDA] Continuando desde piso 1 
+[2025-10-29 16:09:40] Elevador 1 [IDLE] En espera de comandos 
